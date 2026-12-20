@@ -1,0 +1,14 @@
+name: Kaynak kontrolü
+on:
+  workflow_dispatch:
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kontrolü çalıştır
+        run: python3 kontrol.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kontrol-raporu
+          path: kontrol_raporu.md
