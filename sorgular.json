@@ -1,0 +1,19 @@
+{
+  "_not": "Google Haberler sadece RSS'i olmayan ajanslar (Reuters, AP) için deneme. kelimeler birbirinin alternatifi (OR), siteler de öyle. gun: son kaç günün haberleri.",
+  "sorgular": [
+    {
+      "ad": "Reuters ve AP: Türkiye",
+      "dil": "en",
+      "gun": 1,
+      "kelimeler": ["Turkey", "Türkiye", "Turkish"],
+      "siteler": ["reuters.com", "apnews.com"]
+    },
+    {
+      "ad": "Reuters ve AP: göç ve sığınma",
+      "dil": "en",
+      "gun": 2,
+      "kelimeler": ["migration", "migrants", "refugees", "asylum"],
+      "siteler": ["reuters.com", "apnews.com"]
+    }
+  ]
+}

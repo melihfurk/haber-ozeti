@@ -1,0 +1,445 @@
+{
+ "_not": "Aday liste (20.12.2026). rss adresleri tahmindir: kontrol.py hepsini dener, çalışmayanlar için rss_alt'ı dener, o da olmazsa site sayfasından RSS adresini kendisi bulmaya çalışır. taraf alanı taslaktır, künye çalışmasında gözden geçirilecek.",
+ "_cikarilanlar": {
+  "Halk TV": "halktv.com.tr Ekim 2026'da kayyum sürecinde erişime kapandığı bildirildi (Sözcü, 26.10.2026). Site tekrar açılırsa eklenebilir."
+ },
+ "kategoriler": {
+  "ic_siyaset": {
+   "ulusal": [
+    {
+     "ad": "Anadolu Ajansı",
+     "site": "https://www.aa.com.tr",
+     "rss": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
+     "tur": "ajans",
+     "taraf": "iktidara_yakin"
+    },
+    {
+     "ad": "TRT Haber",
+     "site": "https://www.trthaber.com",
+     "rss": "https://www.trthaber.com/sondakika_articles.rss",
+     "tur": "haber",
+     "rss_alt": [
+      "https://www.trthaber.com/manset_articles.rss"
+     ],
+     "taraf": "iktidara_yakin"
+    },
+    {
+     "ad": "Sabah",
+     "site": "https://www.sabah.com.tr",
+     "rss": "https://www.sabah.com.tr/rss/anasayfa.xml",
+     "tur": "haber",
+     "rss_alt": [
+      "https://www.sabah.com.tr/rss/gundem.xml"
+     ],
+     "taraf": "iktidara_yakin"
+    },
+    {
+     "ad": "Cumhuriyet",
+     "site": "https://www.cumhuriyet.com.tr",
+     "rss": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
+     "tur": "haber",
+     "rss_alt": [
+      "https://www.cumhuriyet.com.tr/rss/1.xml"
+     ],
+     "taraf": "muhalefete_yakin"
+    },
+    {
+     "ad": "Sözcü",
+     "site": "https://www.sozcu.com.tr",
+     "rss": "https://www.sozcu.com.tr/feeds-rss-category-gundem",
+     "tur": "haber",
+     "rss_alt": [
+      "https://www.sozcu.com.tr/rss/son-dakika.xml"
+     ],
+     "taraf": "muhalefete_yakin",
+     "not": "Sözcü TV soruşturmasında Mega Ajans'a kayyum atandığı bildirildi (Kas 2026); sahiplik ve yayın çizgisini izle."
+    },
+    {
+     "ad": "BirGün",
+     "site": "https://www.birgun.net",
+     "rss": null,
+     "tur": "haber",
+     "taraf": "muhalefete_yakin"
+    },
+    {
+     "ad": "T24",
+     "site": "https://t24.com.tr",
+     "rss": "https://t24.com.tr/rss",
+     "tur": "haber",
+     "taraf": "bagimsiz_dijital"
+    },
+    {
+     "ad": "Medyascope",
+     "site": "https://medyascope.tv",
+     "rss": "https://medyascope.tv/feed/",
+     "tur": "haber",
+     "taraf": "bagimsiz_dijital"
+    },
+    {
+     "ad": "bianet",
+     "site": "https://bianet.org",
+     "rss": null,
+     "tur": "haber",
+     "taraf": "bagimsiz_dijital"
+    },
+    {
+     "ad": "Hürriyet",
+     "site": "https://www.hurriyet.com.tr",
+     "rss": "https://www.hurriyet.com.tr/rss/anasayfa",
+     "tur": "haber",
+     "taraf": "künye bekliyor"
+    },
+    {
+     "ad": "NTV",
+     "site": "https://www.ntv.com.tr",
+     "rss": "https://www.ntv.com.tr/gundem.rss",
+     "tur": "haber",
+     "taraf": "künye bekliyor"
+    },
+    {
+     "ad": "Habertürk",
+     "site": "https://www.haberturk.com",
+     "rss": "https://www.haberturk.com/rss",
+     "tur": "haber",
+     "taraf": "künye bekliyor"
+    }
+   ],
+   "uluslararasi": [
+    {
+     "ad": "BBC Türkçe",
+     "site": "https://www.bbc.com/turkce",
+     "rss": "https://feeds.bbci.co.uk/turkce/rss.xml",
+     "tur": "haber"
+    },
+    {
+     "ad": "DW Türkçe",
+     "site": "https://www.dw.com/tr",
+     "rss": "https://rss.dw.com/rdf/rss-tur-all",
+     "tur": "haber"
+    },
+    {
+     "ad": "Turkish Minute",
+     "site": "https://www.turkishminute.com",
+     "rss": "https://www.turkishminute.com/feed/",
+     "tur": "haber",
+     "taraf": "künye bekliyor"
+    }
+   ]
+  },
+  "dis_politika": {
+   "ulusal": [
+    {
+     "ad": "AA Dünya",
+     "site": "https://www.aa.com.tr",
+     "rss": "https://www.aa.com.tr/tr/rss/default?cat=dunya",
+     "tur": "ajans",
+     "taraf": "iktidara_yakin"
+    },
+    {
+     "ad": "NTV Dünya",
+     "site": "https://www.ntv.com.tr",
+     "rss": "https://www.ntv.com.tr/dunya.rss",
+     "tur": "haber",
+     "taraf": "künye bekliyor"
+    },
+    {
+     "ad": "TRT Haber Dünya",
+     "site": "https://www.trthaber.com",
+     "rss": "https://www.trthaber.com/dunya_articles.rss",
+     "tur": "haber",
+     "taraf": "iktidara_yakin"
+    }
+   ],
+   "uluslararasi": [
+    {
+     "ad": "BBC World",
+     "site": "https://www.bbc.com/news/world",
+     "rss": "https://feeds.bbci.co.uk/news/world/rss.xml",
+     "tur": "haber"
+    },
+    {
+     "ad": "The Guardian World",
+     "site": "https://www.theguardian.com/world",
+     "rss": "https://www.theguardian.com/world/rss",
+     "tur": "haber"
+    },
+    {
+     "ad": "Al Jazeera English",
+     "site": "https://www.aljazeera.com",
+     "rss": "https://www.aljazeera.com/xml/rss/all.xml",
+     "tur": "haber"
+    },
+    {
+     "ad": "France 24",
+     "site": "https://www.france24.com/en",
+     "rss": "https://www.france24.com/en/rss",
+     "tur": "haber"
+    },
+    {
+     "ad": "Politico Europe",
+     "site": "https://www.politico.eu",
+     "rss": "https://www.politico.eu/feed/",
+     "tur": "haber"
+    },
+    {
+     "ad": "Foreign Policy",
+     "site": "https://foreignpolicy.com",
+     "rss": "https://foreignpolicy.com/feed/",
+     "tur": "dergi"
+    },
+    {
+     "ad": "DW English World",
+     "site": "https://www.dw.com/en",
+     "rss": "https://rss.dw.com/rdf/rss-en-world",
+     "tur": "haber"
+    }
+   ]
+  },
+  "populer_bilim": {
+   "ulusal": [
+    {
+     "ad": "Bilimfili",
+     "site": "https://www.bilimfili.com",
+     "rss": "https://www.bilimfili.com/feed/",
+     "tur": "dergi"
+    },
+    {
+     "ad": "TÜBİTAK Bilim Genç",
+     "site": "https://bilimgenc.tubitak.gov.tr",
+     "rss": null,
+     "tur": "dergi"
+    },
+    {
+     "ad": "Evrim Ağacı",
+     "site": "https://evrimagaci.org",
+     "rss": null,
+     "tur": "dergi"
+    }
+   ],
+   "uluslararasi": [
+    {
+     "ad": "Nature News",
+     "site": "https://www.nature.com/news",
+     "rss": "https://www.nature.com/nature.rss",
+     "tur": "dergi"
+    },
+    {
+     "ad": "Science News",
+     "site": "https://www.sciencenews.org",
+     "rss": "https://www.sciencenews.org/feed",
+     "tur": "dergi"
+    },
+    {
+     "ad": "New Scientist",
+     "site": "https://www.newscientist.com",
+     "rss": "https://www.newscientist.com/feed/home/",
+     "tur": "dergi"
+    },
+    {
+     "ad": "Quanta Magazine",
+     "site": "https://www.quantamagazine.org",
+     "rss": "https://www.quantamagazine.org/feed/",
+     "tur": "dergi"
+    },
+    {
+     "ad": "Phys.org",
+     "site": "https://phys.org",
+     "rss": "https://phys.org/rss-feed/",
+     "tur": "haber"
+    },
+    {
+     "ad": "ScienceDaily",
+     "site": "https://www.sciencedaily.com",
+     "rss": "https://www.sciencedaily.com/rss/all.xml",
+     "tur": "haber"
+    }
+   ]
+  },
+  "yapay_zeka": {
+   "ulusal": [
+    {
+     "ad": "Webrazzi",
+     "site": "https://webrazzi.com",
+     "rss": "https://webrazzi.com/feed/",
+     "tur": "haber"
+    },
+    {
+     "ad": "ShiftDelete",
+     "site": "https://shiftdelete.net",
+     "rss": "https://shiftdelete.net/feed",
+     "tur": "haber"
+    }
+   ],
+   "uluslararasi": [
+    {
+     "ad": "MIT Technology Review",
+     "site": "https://www.technologyreview.com",
+     "rss": "https://www.technologyreview.com/feed/",
+     "tur": "dergi"
+    },
+    {
+     "ad": "The Verge AI",
+     "site": "https://www.theverge.com/ai-artificial-intelligence",
+     "rss": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+     "tur": "haber"
+    },
+    {
+     "ad": "TechCrunch AI",
+     "site": "https://techcrunch.com/category/artificial-intelligence",
+     "rss": "https://techcrunch.com/category/artificial-intelligence/feed/",
+     "tur": "haber"
+    },
+    {
+     "ad": "Ars Technica",
+     "site": "https://arstechnica.com",
+     "rss": "https://feeds.arstechnica.com/arstechnica/index",
+     "tur": "haber"
+    },
+    {
+     "ad": "Import AI",
+     "site": "https://importai.substack.com",
+     "rss": "https://importai.substack.com/feed",
+     "tur": "bülten"
+    },
+    {
+     "ad": "OpenAI News",
+     "site": "https://openai.com/news",
+     "rss": "https://openai.com/news/rss.xml",
+     "tur": "şirket_yayını"
+    },
+    {
+     "ad": "Hugging Face Blog",
+     "site": "https://huggingface.co/blog",
+     "rss": "https://huggingface.co/blog/feed.xml",
+     "tur": "şirket_yayını"
+    }
+   ]
+  },
+  "futbol": {
+   "ulusal": [
+    {
+     "ad": "AA Spor",
+     "site": "https://www.aa.com.tr/tr/spor",
+     "rss": "https://www.aa.com.tr/tr/rss/default?cat=spor",
+     "tur": "ajans",
+     "taraf": "iktidara_yakin"
+    },
+    {
+     "ad": "NTV Spor",
+     "site": "https://www.ntv.com.tr/spor",
+     "rss": "https://www.ntv.com.tr/spor.rss",
+     "tur": "haber",
+     "taraf": "künye bekliyor"
+    },
+    {
+     "ad": "Sözcü Spor",
+     "site": "https://www.sozcu.com.tr/spor",
+     "rss": "https://www.sozcu.com.tr/feeds-rss-category-spor",
+     "tur": "haber",
+     "taraf": "muhalefete_yakin"
+    },
+    {
+     "ad": "Habertürk Spor",
+     "site": "https://www.haberturk.com/spor",
+     "rss": "https://www.haberturk.com/rss/spor.xml",
+     "tur": "haber",
+     "taraf": "künye bekliyor"
+    }
+   ],
+   "uluslararasi": [
+    {
+     "ad": "BBC Sport Football",
+     "site": "https://www.bbc.com/sport/football",
+     "rss": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+     "tur": "haber"
+    },
+    {
+     "ad": "The Guardian Football",
+     "site": "https://www.theguardian.com/football",
+     "rss": "https://www.theguardian.com/football/rss",
+     "tur": "haber"
+    },
+    {
+     "ad": "ESPN Soccer",
+     "site": "https://www.espn.com/soccer",
+     "rss": "https://www.espn.com/espn/rss/soccer/news",
+     "tur": "haber"
+    },
+    {
+     "ad": "Sky Sports Football",
+     "site": "https://www.skysports.com/football",
+     "rss": "https://www.skysports.com/rss/12040",
+     "tur": "haber"
+    }
+   ]
+  },
+  "uluslararasi_goc": {
+   "ulusal": [],
+   "uluslararasi": [
+    {
+     "ad": "The New Humanitarian",
+     "site": "https://www.thenewhumanitarian.org",
+     "rss": "https://www.thenewhumanitarian.org/rss/all.xml",
+     "tur": "haber"
+    },
+    {
+     "ad": "InfoMigrants",
+     "site": "https://www.infomigrants.net",
+     "rss": null,
+     "tur": "haber"
+    },
+    {
+     "ad": "UNHCR Haberler",
+     "site": "https://www.unhcr.org/news",
+     "rss": null,
+     "tur": "kurum_yayını"
+    },
+    {
+     "ad": "IOM Haberler",
+     "site": "https://www.iom.int/news",
+     "rss": null,
+     "tur": "kurum_yayını"
+    },
+    {
+     "ad": "Migration Policy Institute",
+     "site": "https://www.migrationpolicy.org",
+     "rss": null,
+     "tur": "düşünce_kuruluşu"
+    },
+    {
+     "ad": "ReliefWeb",
+     "site": "https://reliefweb.int",
+     "rss": "https://reliefweb.int/updates/rss.xml",
+     "tur": "kurum_yayını"
+    }
+   ]
+  }
+ },
+ "turetilen_basliklar": {
+  "_not": "Kendi RSS'i olmayan başlıklar: genel haber akışlarından kelime süzgeciyle çıkarılacak.",
+  "turkiyedeki_gocmen_multeciler": {
+   "kaynak_kumeleri": [
+    "ic_siyaset"
+   ],
+   "kelimeler": [
+    "göçmen",
+    "mülteci",
+    "sığınmacı",
+    "düzensiz göç",
+    "geri gönderme",
+    "geçici koruma"
+   ]
+  },
+  "secim_anketleri": {
+   "kaynak_kumeleri": [
+    "ic_siyaset"
+   ],
+   "kelimeler": [
+    "anket",
+    "seçim anketi",
+    "kamuoyu araştırması",
+    "oy oranı"
+   ]
+  }
+ }
+}
