@@ -78,7 +78,7 @@
     {
      "ad": "bianet",
      "site": "https://bianet.org",
-     "rss": null,
+     "rss": "https://bianet.org/rss/bianet",
      "tur": "haber",
      "taraf": "bagimsiz_dijital"
     },
@@ -298,7 +298,7 @@
     {
      "ad": "Import AI",
      "site": "https://importai.substack.com",
-     "rss": "https://importai.substack.com/feed",
+     "rss": "https://jack-clark.net/feed/",
      "tur": "bülten"
     },
     {
@@ -403,7 +403,7 @@
     {
      "ad": "Migration Policy Institute",
      "site": "https://www.migrationpolicy.org",
-     "rss": null,
+     "rss": "https://www.migrationpolicy.org/rss.xml",
      "tur": "düşünce_kuruluşu"
     },
     {
