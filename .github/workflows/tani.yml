@@ -1,0 +1,10 @@
+name: Tani
+on:
+  workflow_dispatch:
+jobs:
+  tani:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tanıyı çalıştır
+        run: python3 tani.py
