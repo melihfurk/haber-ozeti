@@ -1,5 +1,5 @@
 {
- "uretim": "2026-12-20T20:19:43.279713+00:00",
+ "uretim": "2026-12-20T20:29:26.141301+00:00",
  "haberler": [
   {
    "baslik": "LaLiga'da Getafe, uzatmalarda Enes Ünal'ın penaltı golüyle kazandı",
@@ -330,6 +330,17 @@
    "tur": "ajans",
    "taraf": "iktidara_yakin",
    "ozet": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla..."
+  },
+  {
+   "baslik": "Bakan Fidan, 17. Büyükelçiler Konferansı kapsamında bölgesel ve tematik oturumlara katıldı",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-17-buyukelciler-konferansi-kapsaminda-bolgesel-ve-tematik-oturumlara-katildi-967260.html",
+   "tarih": "2026-12-20T23:25:00+03:00",
+   "kaynak": "TRT Haber",
+   "kategori": "ic_siyaset",
+   "bolge": "ulusal",
+   "tur": "haber",
+   "taraf": "iktidara_yakin",
+   "ozet": "Dışişleri Bakanı Hakan Fidan, Antalya'da düzenlenen 17. Büyükelçiler Konferansı kapsamında bölgesel ve tematik oturumlara iştirak etti."
   },
   {
    "baslik": "Van'da depremin ardından 248 artçı sarsıntı kaydedildi",
@@ -761,17 +772,6 @@
    "ozet": "Sağlık Bakanı Kemal Memişoğlu, kafatasında sıvı birikmesi olan, tedavisi için Ürdün üzerinden Türk Hava Yollarına (THY) ait tarifeli uçakla İstanbul'a getirilen 9 aylık Gazzeli Emel Ebu Arar'ın yarın ameliyat olacağını açıkladı."
   },
   {
-   "baslik": "4 ülkenin kırmızı bültenle aradığı 5 şüpheli İstanbul'da yakalandı",
-   "link": "https://www.trthaber.com/haber/gundem/4-ulkenin-kirmizi-bultenle-aradigi-5-supheli-istanbulda-yakalandi-967219.html",
-   "tarih": "2026-12-20T11:32:00+03:00",
-   "kaynak": "TRT Haber",
-   "kategori": "ic_siyaset",
-   "bolge": "ulusal",
-   "tur": "haber",
-   "taraf": "iktidara_yakin",
-   "ozet": "İçişleri Bakanlığı, 4 ülke tarafından kırmızı bültenle uluslararası seviyede aranan 5 şüphelinin İstanbul’da yakalandığını duyurdu. Şüphelilerin Shamıl Makhmakhanov, Vusal Yagubov, Gulchahra Atajanova, Kamil Efendi, Gafar Aliyev olduğu belirlendi."
-  },
-  {
    "baslik": "Türkiye'nin diplomasisi dünyaya örnek oldu: Başkan Erdoğan'ın hamlelerine uluslararası övgü!",
    "link": "https://www.sabah.com.tr/gundem/2026/12/20/turkiyenin-diplomasisi-dunyaya-ornek-oldu-baskan-erdoganin-hamlelerine-uluslararasi-ovgu",
    "tarih": "2026-12-20T20:22:39+03:00",
@@ -880,6 +880,17 @@
    "tur": "haber",
    "taraf": "iktidara_yakin",
    "ozet": "Van’ın Muradiye ilçesinde gece yarısı meydana gelen 5.7 büyüklüğündeki depremin ardından Prof. Dr. Şener Üşümezsoy’dan kritik değerlendirmeler geldi. Kırılan hattın 7.2’lik Erciş fayından farklı ve \"stres... Devamı için tıklayınız"
+  },
+  {
+   "baslik": "Beşiktaş Fuzul, Esenler Erokspor'a geçit vermedi!",
+   "link": "https://www.cumhuriyet.com.tr/spor/besiktas-fuzul-esenler-erokspor-a-gecit-vermedi-2566687",
+   "tarih": "2026-12-20T23:25:00+03:00",
+   "kaynak": "Cumhuriyet",
+   "kategori": "ic_siyaset",
+   "bolge": "ulusal",
+   "tur": "haber",
+   "taraf": "muhalefete_yakin",
+   "ozet": "Beşiktaş Fuzul, Basketbol Süper Ligi'nin 12. haftasında karşılaştığı Esenler Erokspor'u 98-92 mağlup etti."
   },
   {
    "baslik": "Adı Trabzonspor ile anılıyordu: Ertuğrul Doğan'dan Richarlison iddialarına yanıt!",
@@ -1311,15 +1322,26 @@
    "ozet": "Beşiktaş BOA, Kadınlar Basketbol Süper Ligi'nin 12. haftasında deplasmanda karşılaştığı Melikgazi Kayseri Basket'i 91-84 mağlup etti."
   },
   {
-   "baslik": "Fenerbahçe Medicana deplasmanda kazandı!",
-   "link": "https://www.cumhuriyet.com.tr/spor/fenerbahce-medicana-deplasmanda-kazandi-2566632",
-   "tarih": "2026-12-20T18:23:00+03:00",
-   "kaynak": "Cumhuriyet",
+   "baslik": "Asırlık çınar hayatını kaybetti; 3 padişah, 12 cumhurbaşkanına tanıklık etti",
+   "link": "https://www.sozcu.com.tr/haci-mehmet-resit-ak-137-yasinda-hayatini-kaybetti-p392267",
+   "tarih": "2026-12-20T23:25:46+03:00",
+   "kaynak": "Sözcü",
    "kategori": "ic_siyaset",
    "bolge": "ulusal",
    "tur": "haber",
    "taraf": "muhalefete_yakin",
-   "ozet": "Fenerbahçe Medicana, Voleybol Sultanlar Ligi'nin 14. haftasında deplasmanda karşılaştığı Manisa Büyükşehir Belediyespor'u 3-1 mağlup etti."
+   "ozet": "Batman Kozluk'ta yaşayan Hacı Mehmet Reşit Ak, bir süredir tedavi gördüğü hastanede hayatını kaybetti. Kendi beyanına gö..."
+  },
+  {
+   "baslik": "Baba-kıza evlerinin önünde silahlı saldırı: Ayşe hayatını kaybetti, baba ağır yaralı",
+   "link": "https://www.sozcu.com.tr/aksaraya-da-baba-kiza-silahli-saldiri-p392249",
+   "tarih": "2026-12-20T23:19:14+03:00",
+   "kaynak": "Sözcü",
+   "kategori": "ic_siyaset",
+   "bolge": "ulusal",
+   "tur": "haber",
+   "taraf": "muhalefete_yakin",
+   "ozet": "Aksaray'da evlerinin önünde silahlı saldırıya uğrayan 16 yaşındaki Ayşe Baykan hayatını kaybetti. Saldırıda yaralanan ba..."
   },
   {
    "baslik": "İçişleri’nde kritik asayiş toplantısı",
@@ -1410,17 +1432,6 @@
    "ozet": "Siirt'te polis ekiplerinin şüphe üzerine durdurduğu TIR'da yapılan aramada, dorsenin içerisine gizlenmiş özel bölmede 18..."
   },
   {
-   "baslik": "Asırlık çınar hayatını kaybetti; 3 padişaha, 12 cumhurbaşkanına tanıklık etti",
-   "link": "https://www.sozcu.com.tr/haci-mehmet-resit-ak-137-yasinda-hayatini-kaybetti-p392267",
-   "tarih": "2026-12-20T21:19:33+03:00",
-   "kaynak": "Sözcü",
-   "kategori": "ic_siyaset",
-   "bolge": "ulusal",
-   "tur": "haber",
-   "taraf": "muhalefete_yakin",
-   "ozet": "Batman Kozluk'ta yaşayan Hacı Mehmet Reşit Ak, bir süredir tedavi gördüğü hastanede hayatını kaybetti. Kendi beyanına gö..."
-  },
-  {
    "baslik": "Sondaj kuyusuna düşen Harun Efe'yi kurtarma çalışması başlatıldı",
    "link": "https://www.sozcu.com.tr/sondaj-kuyusuna-dusen-harun-efe-yi-kurtarma-calismasi-baslatildi-p392270",
    "tarih": "2026-12-20T20:43:29+03:00",
@@ -1485,17 +1496,6 @@
    "tur": "haber",
    "taraf": "muhalefete_yakin",
    "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, Van'ın Başkale ilçesinde görevi başında rahatsızlanarak şehit olan Piyade Er Mehmet ..."
-  },
-  {
-   "baslik": "Baba-kıza evlerinin önünde silahlı saldırı: Ayşe hayatını kaybetti, baba ağır yaralı",
-   "link": "https://www.sozcu.com.tr/aksaraya-da-baba-kiza-silahli-saldiri-p392249",
-   "tarih": "2026-12-20T18:27:53+03:00",
-   "kaynak": "Sözcü",
-   "kategori": "ic_siyaset",
-   "bolge": "ulusal",
-   "tur": "haber",
-   "taraf": "muhalefete_yakin",
-   "ozet": "Aksaray'da evlerinin önünde silahlı saldırıya uğrayan 16 yaşındaki Ayşe B. hayatını kaybetti. Saldırıda yaralanan babası..."
   },
   {
    "baslik": "AFAD, Van depremine ilişkin son durumu açıkladı: 234 artçı sarsıntı kaydedildi",
@@ -2950,15 +2950,26 @@
    "ozet": "Rol aldığı projelerdeki performansıyla dikkatleri üzerine çekti, başarılı oyunculuğuyla geniş bir hayran kitlesi edindi. Şimdilerde yeni filmi “Kirpilerin Savaşı”yla festival heyecanı yaşıyor. Rojbin Erden ile hem film heyecanını, hem kariyerini hem de hayallerini konuştuk."
   },
   {
-   "baslik": "Burdur'da 3 çocuk dağda mahsur kaldı: Ekipler seferber oldu",
-   "link": "https://www.ntv.com.tr/turkiye/burdurda-3-cocuk-dagda-mahsur-kaldi-ekipler-seferber-oldu-1756476",
-   "tarih": "2026-12-20T22:36:04+03:00",
+   "baslik": "Polis memuru, hemşire olan eski eşini silahla vurdu",
+   "link": "https://www.ntv.com.tr/turkiye/polis-memuru-hemsire-olan-eski-esini-silahla-vurdu-1756477",
+   "tarih": "2026-12-20T23:26:04+03:00",
    "kaynak": "NTV",
    "kategori": "ic_siyaset",
    "bolge": "ulusal",
    "tur": "haber",
    "taraf": "künye bekliyor",
-   "ozet": "Burdur'un Bucak ilçesinde Kestel Dağı'na amatör tırmanış yapmak isteyen 3 çocuk, dağda mahsur kaldı. Çocukların yardım çağrısı üzerine bölgeye AFAD ve jandarma ekipleri sevk edildi."
+   "ozet": "Zonguldak'ın Kozlu ilçesinde polis memuru, tartıştığı eski eşini tabancayla ateş ederek ağır yaraladı."
+  },
+  {
+   "baslik": "Burdur'da 3 çocuk dağda mahsur kaldı: Ekipler 4 saatte kurtardı",
+   "link": "https://www.ntv.com.tr/turkiye/burdurda-3-cocuk-dagda-mahsur-kaldi-ekipler-seferber-oldu-1756476",
+   "tarih": "2026-12-20T23:19:46+03:00",
+   "kaynak": "NTV",
+   "kategori": "ic_siyaset",
+   "bolge": "ulusal",
+   "tur": "haber",
+   "taraf": "künye bekliyor",
+   "ozet": "Burdur'un Bucak ilçesinde Kestel Dağı'na amatör tırmanış yapmak isteyen 3 çocuk, dağda mahsur kaldı. Yardım çağrısı üzerine AFAD ve jandarma ekipleri yaklaşık 4 saatlik çalışmayla kurtardı."
   },
   {
    "baslik": "Van'da 5,7'lik deprem sonrası 248 artçı sarsıntı. Muradiye ilçesinde eğitime 2 gün ara verildi",
@@ -3047,17 +3058,6 @@
    "tur": "haber",
    "taraf": "künye bekliyor",
    "ozet": "Yılın son kabine toplantısı yarın yapılacak. Toplantıda emekliye refah payı düzenlemesi, asgari ücret görüşmelerindeki son durum ile F-35 tedarik ve S-400 satış süreçleri ele alınacak."
-  },
-  {
-   "baslik": "İstanbul'da gündüz bahar, gece kış. Sıcaklık 15 derecelere çıkacak ancak salı gününe dikkat",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-gunduz-bahar-gece-kis-sicaklik-15-derecelere-cikacak-ancak-sali-gunune-dikkat-1756376",
-   "tarih": "2026-12-20T16:55:36+03:00",
-   "kaynak": "NTV",
-   "kategori": "ic_siyaset",
-   "bolge": "ulusal",
-   "tur": "haber",
-   "taraf": "künye bekliyor",
-   "ozet": "Soğuk geçen günlerin ardından İstanbul'da bu hafta sıcaklıklar 15 dereceye kadar yükselecek. Bahar tadında bir hafta geçirecek kentte, salı günü hariç yağış beklenmiyor."
   },
   {
    "baslik": "Malatya'da 4,2 büyüklüğünde deprem",
@@ -3170,6 +3170,50 @@
    "ozet": "Van'da depremin ardından ortaya çıkan görüntülerde market raflarındaki ürünlerin yere saçıldığı, binalarda çatlakların oluştuğu ve fayansların döküldüğü görüldü."
   },
   {
+   "baslik": "Italiano: 2026'yı çok iyi bitirdik!",
+   "link": "https://www.haberturk.com/spor/besiktas-teknik-direktoru-vincenzo-italiano-2026-yi-cok-iyi-bitirdik-3936491",
+   "tarih": "2026-12-20T20:23:55+00:00",
+   "kaynak": "Habertürk",
+   "kategori": "ic_siyaset",
+   "bolge": "ulusal",
+   "tur": "haber",
+   "taraf": "künye bekliyor",
+   "ozet": "Trendyol Süper Lig'in 16. haftasında Beşiktaş, sahasında ağırladığı Çaykur Rizespor'u 3-0 mağlup etti ve lider Galatasaray ile arasındaki puan farkını 4'e indirdi. Siyah-beyazlılarda teknik direktör Vincenzo Italiano, karşılaşmanın ardından açıklamalarda bulundu."
+  },
+  {
+   "baslik": "Van'daki 5,7'lik depremde son durum",
+   "link": "https://www.haberturk.com/gundem/van-daki-5-7-lik-depremde-son-durum-afad-dan-aciklama-3936492",
+   "tarih": "2026-12-20T20:18:25+00:00",
+   "kaynak": "Habertürk",
+   "kategori": "ic_siyaset",
+   "bolge": "ulusal",
+   "tur": "haber",
+   "taraf": "künye bekliyor",
+   "ozet": "Van'ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki depremin ardından bölgedeki çalışmalar aralıksız sürüyor. Afet ve Acil Durum Yönetimi Başkanlığı (AFAD), toplam 343 ihbara müdahale edildiğini, yaralanan 5 kişiden 2'sinin tedavisinin sürdüğünü belirtti. AFAD, depremin ardından an itibarıyla 248 artçı sarsıntının kaydedildiğini bildirdi"
+  },
+  {
+   "baslik": "Muğla’da feci kaza: Ölü ve yaralılar var",
+   "link": "https://www.haberturk.com/gundem/mugla-da-traktor-ile-otomobil-carpisti-2-olu-2-yarali-3936493",
+   "tarih": "2026-12-20T20:15:21+00:00",
+   "kaynak": "Habertürk",
+   "kategori": "ic_siyaset",
+   "bolge": "ulusal",
+   "tur": "haber",
+   "taraf": "künye bekliyor",
+   "ozet": "Muğla’nın Seydikemer ilçesinde, römorklu traktör ile otomobilin çarpıştığı kazada Ülker Önder ve Hafize Güngör hayatını kaybetti, 2 kişi de yaralandı."
+  },
+  {
+   "baslik": "Beşiktaş Fuzul deplasmanda kazandı!",
+   "link": "https://www.haberturk.com/spor/besiktas-fuzul-deplasmanda-esenler-erokspor-engelini-asti-3936496",
+   "tarih": "2026-12-20T20:13:14+00:00",
+   "kaynak": "Habertürk",
+   "kategori": "ic_siyaset",
+   "bolge": "ulusal",
+   "tur": "haber",
+   "taraf": "künye bekliyor",
+   "ozet": "Türkiye Sigorta Basketbol Süper Ligi'nin 12. haftasında Beşiktaş Fuzul, deplasmanda Esenler Erokspor'u 98-92 mağlup etti."
+  },
+  {
    "baslik": "Polis memuru, eski eşini tabancayla vurdu",
    "link": "https://www.haberturk.com/gundem/polis-memuru-hemsire-olan-eski-esini-tabancayla-yaraladi-3936495",
    "tarih": "2026-12-20T20:02:45+00:00",
@@ -3190,28 +3234,6 @@
    "tur": "haber",
    "taraf": "künye bekliyor",
    "ozet": "Çaykur Rizespor Teknik Direktörü Recep Uçar, Süper Lig'in 16. haftasında 3-0 yenildikleri Beşiktaş maçının ardından değerlendirmelerde bulundu. Beşiktaş deplasmanının ülkenin en zor deplasmanlarından biri olduğunu vurgulayan Uçar, \"Zor bir maç bekliyorduk. Beşiktaş deplasmanı ülkenin en zor deplasmanlarından birisi. Özellikle bugün ekstra konsantre olmuş Beşiktaş taraftarının itici gücü, oyuncuların ekstra motivasyonunu da normal standartların üstünde zorlukta bir maç beklediğimizi maçtan önce s"
-  },
-  {
-   "baslik": "Italiano: 2026'yı çok iyi bitirdik!",
-   "link": "https://www.haberturk.com/spor/besiktas-teknik-direktoru-vincenzo-italiano-2026-yi-cok-iyi-bitirdik-3936491",
-   "tarih": "2026-12-20T19:59:13+00:00",
-   "kaynak": "Habertürk",
-   "kategori": "ic_siyaset",
-   "bolge": "ulusal",
-   "tur": "haber",
-   "taraf": "künye bekliyor",
-   "ozet": "Trendyol Süper Lig'in 16. haftasında Beşiktaş, sahasında ağırladığı Çaykur Rizespor'u 3-0 mağlup etti ve lider Galatasaray ile arasındaki puan farkını 4'e indirdi. Siyah-beyazlılarda teknik direktör Vincenzo Italiano, karşılaşmanın ardından açıklamalarda bulundu."
-  },
-  {
-   "baslik": "Muğla’da feci kaza: Ölü ve yaralılar var",
-   "link": "https://www.haberturk.com/gundem/mugla-da-traktor-ile-otomobil-carpisti-2-olu-2-yarali-3936493",
-   "tarih": "2026-12-20T19:44:46+00:00",
-   "kaynak": "Habertürk",
-   "kategori": "ic_siyaset",
-   "bolge": "ulusal",
-   "tur": "haber",
-   "taraf": "künye bekliyor",
-   "ozet": "Muğla’nın Seydikemer ilçesinde, römorklu traktör ile otomobilin çarpıştığı kazada Ülker Önder ve Hafize Güngör hayatını kaybetti, 2 kişi de yaralandı."
   },
   {
    "baslik": "A.Madrid, 3 maç sonra galip geldi!",
@@ -3586,28 +3608,6 @@
    "tur": "haber",
    "taraf": "künye bekliyor",
    "ozet": "Şarkıcı Ebru Yaşar'ın annesi Nesrin Yaşar, Zincirlikuyu Camii'nde kılınan cenaze namazının ardından Zincirlikuyu Mezarlığı'na defnedildi"
-  },
-  {
-   "baslik": "Trabzonspor'da Salah sevinci!",
-   "link": "https://www.haberturk.com/spor/trabzonspor-un-kocaelispor-maci-hazirliklari-tamamlandi-3936448",
-   "tarih": "2026-12-20T14:39:38+00:00",
-   "kaynak": "Habertürk",
-   "kategori": "ic_siyaset",
-   "bolge": "ulusal",
-   "tur": "haber",
-   "taraf": "künye bekliyor",
-   "ozet": "Trendyol Süper Lig'in 16. haftasında Trabzonspor, evinde oynayacağı Kocaelispor maçının hazırlıklarını tamamladı. Bordo-mavililerde Muhammed Salah antrenmana katıldı."
-  },
-  {
-   "baslik": "Silahlı saldırıda 16 yaşındaki Ayşe öldü!",
-   "link": "https://www.haberturk.com/gundem/evlerinin-onunde-silahli-saldiriya-ugrayan-ayse-oldu-babasi-yaralandi-3936450",
-   "tarih": "2026-12-20T14:36:15+00:00",
-   "kaynak": "Habertürk",
-   "kategori": "ic_siyaset",
-   "bolge": "ulusal",
-   "tur": "haber",
-   "taraf": "künye bekliyor",
-   "ozet": "Aksaray'da tam bir dehşet yaşandı. Olayda evlerinin önünde silahlı saldırıya uğrayan 16 yaşındaki Ayşe B. hayatını kaybetti, babası Mehmet B. yaralandı"
   },
   {
    "baslik": "Lübnan'da on binlerce Hizbullah destekçisi başkent Beyrut'ta protesto düzenledi",
@@ -5158,7 +5158,7 @@
    "bolge": "uluslararasi",
    "tur": "haber",
    "taraf": "",
-   "ozet": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as heatwave warnings have been issued for multiple states. The Bureau of Meteorology issued warnings for New South Wales, Victoria, Tasmania, South Australia and Western Australia. Continue reading..."
+   "ozet": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warnings for New South Wales, Victoria, Tasmania, South Australia and Western Australia. On Tuesday, Melbourne residents can expect a 41C day ahead of relief and a cool change on Wednesday. Temperatures in the l"
   },
   {
    "baslik": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
@@ -5326,6 +5326,17 @@
    "ozet": "One year ago, the government held an election-winning lead. If votes were cast today, Anthony Albanese would be packing his bags Get our breaking news email , free app or daily news podcast Anthony Albanese and his Labor government end the year bruised and on the nose with voters. One year ago, they held an election-winning lead, according to the Guardian Essential poll . But if votes were cast today, Albanese would be packing his bags to leave the Lodge. Albanese and Labor were tracking well in"
   },
   {
+   "baslik": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
+   "tarih": "2026-12-20T14:00:09+00:00",
+   "kaynak": "The Guardian World",
+   "kategori": "dis_politika",
+   "bolge": "uluslararasi",
+   "tur": "haber",
+   "taraf": "",
+   "ozet": "Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking news email , free app or daily news podcast Betty Zhang began working in a university neuroscience lab at the age of 15, and has dedicated herself to scientific research, innovation and investment ever since. The daughter of two academics, Zhang always believed she would complete a PhD. She took time away from study to work in venture capit"
+  },
+  {
    "baslik": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
    "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
    "tarih": "2026-12-20T14:00:07+00:00",
@@ -5368,17 +5379,6 @@
    "tur": "haber",
    "taraf": "",
    "ozet": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s tot"
-  },
-  {
-   "baslik": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-   "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-   "tarih": "2026-12-20T03:07:36+00:00",
-   "kaynak": "The Guardian World",
-   "kategori": "dis_politika",
-   "bolge": "uluslararasi",
-   "tur": "haber",
-   "taraf": "",
-   "ozet": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize , an award founded by the prince that gives winners grant"
   },
   {
    "baslik": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
@@ -7559,17 +7559,6 @@
    "ozet": "İstanbul Başakşehir, Trendyol Süper Lig'in 16. haftasında bugün sahasında Erzurumspor FK ile mücadele edecek."
   },
   {
-   "baslik": "Hull City hakkında stat teminatlı kredi aldığı iddiasıyla soruşturma başlatıldı",
-   "link": "https://www.aa.com.tr/tr/spor/hull-city-hakkinda-stat-teminatli-kredi-aldigi-iddiasiyla-sorusturma-baslatildi/4164263",
-   "tarih": "2026-12-18T23:25:44+03:00",
-   "kaynak": "AA Spor",
-   "kategori": "futbol",
-   "bolge": "ulusal",
-   "tur": "ajans",
-   "taraf": "iktidara_yakin",
-   "ozet": "Bağımsız Futbol Denetleme Kurulu (IFR), İngiltere Premier Lig ekiplerinden Hull City'nin maçlarını oynadığı MKM Stadı'nı teminat göstererek kredi aldığı iddiasıyla kulüp hakkında soruşturma başlattığını duyurdu."
-  },
-  {
    "baslik": "Nihat Kahveci Beşiktaş’ın galibiyeti sonrası 'Alın pamuklara sarın' diyerek o isme övgü yağdırdı",
    "link": "https://www.sozcu.com.tr/nihat-kahveci-besiktas-in-galibiyeti-sonrasi-alin-pamuklara-sarin-diyerek-o-isme-ovgu-yagdirdi-p392288",
    "tarih": "2026-12-20T22:58:33+03:00",
@@ -8010,6 +7999,17 @@
    "ozet": "Agbadou'nun sakatlanmasının ardından savunma hattına iki takviye yapmayı planlayan siyah-beyazlılar, Napoli forması giye..."
   },
   {
+   "baslik": "Italiano: 2026'yı çok iyi bitirdik!",
+   "link": "https://www.haberturk.com/spor/besiktas-teknik-direktoru-vincenzo-italiano-2026-yi-cok-iyi-bitirdik-3936491",
+   "tarih": "2026-12-20T20:24:14+00:00",
+   "kaynak": "Habertürk Spor",
+   "kategori": "futbol",
+   "bolge": "ulusal",
+   "tur": "haber",
+   "taraf": "künye bekliyor",
+   "ozet": "Trendyol Süper Lig'in 16. haftasında Beşiktaş, sahasında ağırladığı Çaykur Rizespor'u 3-0 mağlup etti ve lider Galatasaray ile arasındaki puan farkını 4'e indirdi. Siyah-beyazlılarda teknik direktör Vincenzo Italiano, karşılaşmanın ardından açıklamalarda bulundu."
+  },
+  {
    "baslik": "Beşiktaş Fuzul deplasmanda kazandı!",
    "link": "https://www.haberturk.com/spor/besiktas-fuzul-deplasmanda-esenler-erokspor-engelini-asti-3936496",
    "tarih": "2026-12-20T20:13:14+00:00",
@@ -8030,17 +8030,6 @@
    "tur": "haber",
    "taraf": "künye bekliyor",
    "ozet": "Çaykur Rizespor Teknik Direktörü Recep Uçar, Süper Lig'in 16. haftasında 3-0 yenildikleri Beşiktaş maçının ardından değerlendirmelerde bulundu. Beşiktaş deplasmanının ülkenin en zor deplasmanlarından biri olduğunu vurgulayan Uçar, \"Zor bir maç bekliyorduk. Beşiktaş deplasmanı ülkenin en zor deplasmanlarından birisi. Özellikle bugün ekstra konsantre olmuş Beşiktaş taraftarının itici gücü, oyuncuların ekstra motivasyonunu da normal standartların üstünde zorlukta bir maç beklediğimizi maçtan önce s"
-  },
-  {
-   "baslik": "Italiano: 2026'yı çok iyi bitirdik!",
-   "link": "https://www.haberturk.com/spor/besiktas-teknik-direktoru-vincenzo-italiano-2026-yi-cok-iyi-bitirdik-3936491",
-   "tarih": "2026-12-20T19:59:13+00:00",
-   "kaynak": "Habertürk Spor",
-   "kategori": "futbol",
-   "bolge": "ulusal",
-   "tur": "haber",
-   "taraf": "künye bekliyor",
-   "ozet": "Trendyol Süper Lig'in 16. haftasında Beşiktaş, sahasında ağırladığı Çaykur Rizespor'u 3-0 mağlup etti ve lider Galatasaray ile arasındaki puan farkını 4'e indirdi. Siyah-beyazlılarda teknik direktör Vincenzo Italiano, karşılaşmanın ardından açıklamalarda bulundu."
   },
   {
    "baslik": "A.Madrid, 3 maç sonra galip geldi!",
@@ -8744,7 +8733,7 @@
    "bolge": "uluslararasi",
    "tur": "haber",
    "taraf": "",
-   "ozet": "Manchester United will be bottom of the table on Christmas Day and history shows that only four teams during the Premier League era have avoided relegation from this desperate position. Yet anybody who watched their second-half performance here will know there remains hope for them. United trailed 3-1 straight after the restart when Kai Havertz exposed their defensive frailties for the umpteenth time. It is simply not sustainable to be this vulnerable at the back and Arsenal were on their way to"
+   "ozet": "Manchester United will be bottom of the table on Christmas Day and history shows that only four teams during the Premier League era have avoided relegation from this desperate ­position. Yet anybody who watched their ­second-half performance here will know there remains hope for them. United trailed 3-1 four minutes after the restart when Kai Havertz exposed their defensive frailties for the umpteenth time. It is not sustainable to be this vulnerable at the back and Arsenal were on their way to "
   },
   {
    "baslik": "The Guardian view on Gianni Infantino’s re-election campaign: football deserves better – but money is talking | Editorial",
@@ -8967,6 +8956,17 @@
    "ozet": "Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach Xaver Schlager, somewhat on brand, is wearing a plain white T-shirt. He is not one for dazzling designer clothes. Or supercars. In fact, sometimes he pitches up to Nottingham Forest training on two wheels. “I live 10 minutes away, so whether I take the bicycle or the car, it’s the same amount of time … sometimes I’m faster with the bicycle,” says the Austria m"
   },
   {
+   "baslik": "Ipswich latest: Keane says Ipswich 'lost trust' in O'Neil",
+   "link": "https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "tarih": "2026-12-20T20:09:00+00:00",
+   "kaynak": "Sky Sports Football",
+   "kategori": "futbol",
+   "bolge": "uluslararasi",
+   "tur": "haber",
+   "taraf": "",
+   "ozet": ""
+  },
+  {
    "baslik": "Brighton thrash Ipswich to increase pressure on O'Neil",
    "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
    "tarih": "2026-12-20T19:55:00+00:00",
@@ -9110,17 +9110,6 @@
    "ozet": "Charley Hull's Atlanta Drive GC were knocked out of the WTGL on Sunday night after they suffered a 6-2 defeat to New York Golf Club in the first semi-final."
   },
   {
-   "baslik": "Rangers beat Hearts to return top of tree for Christmas",
-   "link": "https://www.skysports.com/football/rangers-vs-hearts/report/558445",
-   "tarih": "2026-12-20T16:20:00+00:00",
-   "kaynak": "Sky Sports Football",
-   "kategori": "futbol",
-   "bolge": "uluslararasi",
-   "tur": "haber",
-   "taraf": "",
-   "ozet": "Rampant Rangers made another statement of intent as they hammered Hearts to remain top of the Scottish Premiership for Christmas."
-  },
-  {
    "baslik": "Forest survive nervy finish to secure win against Everton",
    "link": "https://www.skysports.com/watch/video/13626180/nottingham-forest-2-1-everton-premier-league-highlights",
    "tarih": "2026-12-20T16:19:00+00:00",
@@ -9174,83 +9163,6 @@
    "tur": "haber",
    "taraf": "",
    "ozet": "England wrapped up an emphatic 218-run victory over South Africa in Johannesburg to take a 1-0 lead in the three-match series and start Stephen Fleming's reign as head coach with a win."
-  },
-  {
-   "baslik": "Statement by OCHA Sudan on deadly drone strikes in Nyala",
-   "link": "https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala",
-   "tarih": "2026-12-20T09:02:03+00:00",
-   "kaynak": "ReliefWeb",
-   "kategori": "uluslararasi_goc",
-   "bolge": "uluslararasi",
-   "tur": "kurum_yayını",
-   "taraf": "",
-   "ozet": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. (Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of civilians and injured hundreds more. A drone strike hit a market in Derig displacement camp, while another reportedly killed several young people playing football. These were civilians going about their daily lives in a pl"
-  },
-  {
-   "baslik": "2027 Somalia PSEA Action Plan",
-   "link": "https://reliefweb.int/report/somalia/2027-somalia-psea-action-plan",
-   "tarih": "2026-12-20T08:36:49+00:00",
-   "kaynak": "ReliefWeb",
-   "kategori": "uluslararasi_goc",
-   "bolge": "uluslararasi",
-   "tur": "kurum_yayını",
-   "taraf": "",
-   "ozet": "Country: Somalia Source: UN Country Team in Somalia Please refer to the attached file."
-  },
-  {
-   "baslik": "Afghanistan: Humanitarian Access Snapshot (November 2026)",
-   "link": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-access-snapshot-november-2026",
-   "tarih": "2026-12-20T07:00:05+00:00",
-   "kaynak": "ReliefWeb",
-   "kategori": "uluslararasi_goc",
-   "bolge": "uluslararasi",
-   "tur": "kurum_yayını",
-   "taraf": "",
-   "ozet": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic."
-  },
-  {
-   "baslik": "Yemen Market and Trade Bulletin November 2026 - Issued on 20th December 2026",
-   "link": "https://reliefweb.int/report/yemen/yemen-market-and-trade-bulletin-november-2026-issued-20th-december-2026",
-   "tarih": "2026-12-20T06:27:52+00:00",
-   "kaynak": "ReliefWeb",
-   "kategori": "uluslararasi_goc",
-   "bolge": "uluslararasi",
-   "tur": "kurum_yayını",
-   "taraf": "",
-   "ozet": "Country: Yemen Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. SHORT-TERM OUTLOOK AND IMPLICATIONS ON FOOD SECURITY: Acute food insecurity in Yemen is projected to worsen through early-to-mid 2027 as import dependency, climate shocks, funding shortfalls, and regional spillovers compound renewed conflict. Food Security Agriculture Cluster (FSAC) briefings put humanitarian needs about 18.9 million people—roughly 67% in SBA-controlled areas and 33%"
-  },
-  {
-   "baslik": "Ecuador: ENOS - Lluvia e inundaciones - Flash Update No. 04 (al 19 de diciembre 2026)",
-   "link": "https://reliefweb.int/report/ecuador/ecuador-enos-lluvia-e-inundaciones-flash-update-no-04-al-19-de-diciembre-2026",
-   "tarih": "2026-12-20T03:11:07+00:00",
-   "kaynak": "ReliefWeb",
-   "kategori": "uluslararasi_goc",
-   "bolge": "uluslararasi",
-   "tur": "kurum_yayını",
-   "taraf": "",
-   "ozet": "Country: Ecuador Source: UN Country Team in Ecuador Please refer to the attached file. DESTACADOS Ante la intensificación de las precipitaciones, el incremento de las afectaciones y las necesidades humanitarias de la población, el Gobierno de Ecuador declaró el Estado de Emergencia Nacional por 90 días, el 13 de diciembre de 2026, mediante la Resolución N°SNGR-447-2026. Además, se encuentran vigentes 4 declaratorias de emergencia provinciales y 21 cantonales, incluyendo territorios prioritarios "
-  },
-  {
-   "baslik": "Joint statement: Urgent action needed to avert a worsening food and nutrition catastrophe in Sudan",
-   "link": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan",
-   "tarih": "2026-12-19T09:12:15+00:00",
-   "kaynak": "ReliefWeb",
-   "kategori": "uluslararasi_goc",
-   "bolge": "uluslararasi",
-   "tur": "kurum_yayını",
-   "taraf": "",
-   "ozet": "Country: Sudan Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident and Humanitarian Coordinator in Sudan Sudan is facing a food and nutrition catastrophe, and the window to prevent further loss of life is rapidly closing. Humanitarian and development partners urgently call for $1.35 billion to save lives, protect livelihoods and prevent further suffering. The appeal combines immediate life-saving humanitarian assistance with longer-term resilience interventions, prioriti"
-  },
-  {
-   "baslik": "DR Congo: République démocratique du Congo - Présence opérationnelle des acteurs de la réponse humanitaire dans les zones affectées par la MVE - au 31 août 2026",
-   "link": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-des-acteurs-de-la-reponse-humanitaire-dans-les-zones-affectees-par-la-mve-au-31-aout-2026",
-   "tarih": "2026-12-19T03:48:38+00:00",
-   "kaynak": "ReliefWeb",
-   "kategori": "uluslararasi_goc",
-   "bolge": "uluslararasi",
-   "tur": "kurum_yayını",
-   "taraf": "",
-   "ozet": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic."
   }
  ]
 }
