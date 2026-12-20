@@ -26,6 +26,7 @@ IC_SIYASET = rx(
     r"mutlak butlan", r"\bkabine", r"\baym\b", r"anayasa mahkemesi", r"yargıtay",
     r"\bdmm\b", r"dezenformasyon", r"içişleri bakan", r"adalet bakan",
     r"cevdet yılmaz",
+    r"sendika", r"\bdisk\b", r"\bkesk\b", r"\bbaro", r"gezi davası",
 )
 
 FUTBOL_DISI = rx(
@@ -43,11 +44,11 @@ YAPAY_ZEKA = rx(
 )
 
 GOC_TR = rx(r"göçmen", r"mülteci", r"sığınmacı", r"düzensiz göç", r"geri gönder",
-            r"geçici koruma", r"sınır dışı")
+            r"geçici koruma")
 GOC_TR_HARIC = rx(r"gazze", r"filistin")
 ANKET = rx(r"anket", r"kamuoyu araştırma", r"oy oranı")
 GOC_DIS = rx(r"migra", r"refugee", r"asylum", r"göçmen", r"mülteci", r"sığınmacı",
-             r"rohingya", r"deport", r"displac", r"returnee")
+             r"rohingya", r"deport", r"returnee")
 
 # (yeni başlık, hangi başlıktan türetilsin, içermesi gereken, içermemesi gereken)
 TURETILEN = [
