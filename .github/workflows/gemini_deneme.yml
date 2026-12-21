@@ -1,0 +1,12 @@
+name: Gemini deneme
+on:
+  workflow_dispatch:
+jobs:
+  deneme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gemini ile konu denemesi
+        run: python3 gemini_deneme.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
