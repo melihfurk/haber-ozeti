@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>Haber Tinder'ı</title>
+  <style>
+    :root {
+      --bg: #0e1014;
+      --card: #171b22;
+      --card-2: #202631;
+      --text: #f1f4f8;
+      --muted: #98a2b3;
+      --line: #2c3442;
+      --ok: #2ecc71;
+      --no: #ff5c5c;
+      --pin: #6ea8fe;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      padding: 16px;
+      gap: 14px;
+    }
+    .top {
+      max-width: 520px; width: 100%; margin: 0 auto;
+      display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+    }
+    .meta { font-size: 0.85rem; color: var(--muted); }
+    .btn, label.btn {
+      background: var(--card-2); color: var(--text);
+      border: 1px solid var(--line); border-radius: 10px;
+      padding: 8px 12px; font-size: 0.85rem; cursor: pointer;
+    }
+    input[type="file"] { display: none; }
+    .stage {
+      max-width: 520px; width: 100%; margin: auto;
+      position: relative; min-height: 360px; display: grid; align-items: center;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 18px; padding: 22px;
+      box-shadow: 0 18px 40px rgba(0,0,0,.35);
+      touch-action: none; user-select: none;
+      transition: transform .18s ease, opacity .18s ease;
+    }
+    .tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; font-size: 0.78rem; }
+    .tag { background: var(--card-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; color: var(--muted); }
+    .title { font-size: 1.25rem; font-weight: 700; line-height: 1.35; margin: 0 0 12px; }
+    .note { color: var(--muted); font-size: 0.92rem; margin: 0 0 14px; }
+    .link { font-size: 0.85rem; color: var(--pin); text-decoration: none; }
+    .actions {
+      max-width: 520px; width: 100%; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px;
+    }
+    .act {
+      padding: 13px; border-radius: 12px; font-weight: 600; font-size: 0.95rem;
+      border: 1px solid var(--line); background: var(--card); color: var(--text); cursor: pointer;
+    }
+    .act.no { border-color: rgba(255,92,92,.45); color: var(--no); }
+    .act.pin { border-color: rgba(110,168,254,.45); color: var(--pin); }
+    .act.ok { border-color: rgba(46,204,113,.45); color: var(--ok); }
+    .done { text-align: center; padding: 28px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="meta" id="progress">Deste bekleniyor...</div>
+    <div style="display:flex;gap:8px;">
+      <label class="btn">JSON Seç<input id="fileInput" type="file" accept=".json" /></label>
+      <button class="btn" id="exportBtn">Tercihleri İndir</button>
+    </div>
+  </div>
+
+  <div class="stage" id="stage">
+    <div class="done">
+      <strong>haberler_yz.json</strong> yükleniyor... Açılmazsa sağ üstten seç.
+    </div>
+  </div>
+
+  <div class="actions">
+    <button class="act no" id="btnNo">← Geç</button>
+    <button class="act pin" id="btnPin">↑ Kesin Özet</button>
+    <button class="act ok" id="btnOk">Tut →</button>
+  </div>
+
+  <script>
+    const DECK_LIMIT = 35;
+    const STORAGE_KEY = "haber_tinder_tercihler_v1";
+    const state = { deck: [], idx: 0, votes: JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]") };
+
+    function saveVotes() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.votes));
+    }
+
+    function loadData(json) {
+      const seen = new Set(state.votes.map(v => v.baslik));
+      const pool = (json.haberler || []).filter(h => !seen.has(h.baslik));
+      state.deck = pool.slice(0, DECK_LIMIT);
+      state.idx = 0;
+      render();
+    }
+
+    function vote(karar) {
+      const item = state.deck[state.idx];
+      if (!item) return;
+      state.votes.push({
+        karar,
+        baslik: item.baslik || "",
+        konu: item.yz_konu || item.kategori || "",
+        kaynak: item.kaynak || "",
+        tarih: new Date().toISOString()
+      });
+      saveVotes();
+      state.idx++;
+      render();
+    }
+
+    function render() {
+      const stage = document.getElementById("stage");
+      const prog = document.getElementById("progress");
+      const item = state.deck[state.idx];
+
+      const tut = state.votes.filter(v => v.karar === "tut").length;
+      const ozet = state.votes.filter(v => v.karar === "ozet").length;
+      const gec = state.votes.filter(v => v.karar === "gec").length;
+      prog.textContent = `Kart ${Math.min(state.idx + 1, state.deck.length)}/${state.deck.length} · Tut:${tut} Özet:${ozet} Geç:${gec}`;
+
+      if (!item) {
+        stage.innerHTML = `
+          <div class="done">
+            <h3>Bugünün destesi bitti</h3>
+            <p class="note">Tercihler tarayıcıda saklandı. İstersen JSON indirip depoya ekleyebilirsin.</p>
+          </div>
+        `;
+        return;
+      }
+
+      const safe = s => String(s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+      stage.innerHTML = `
+        <article class="card" id="card">
+          <div class="tags">
+            <span class="tag">${safe(item.yz_konu || item.kategori || "Genel")}</span>
+            ${item.kaynak ? `<span class="tag">${safe(item.kaynak)}</span>` : ""}
+          </div>
+          <h2 class="title">${safe(item.baslik || "(Başlıksız)")}</h2>
+          ${item.yz_neden ? `<p class="note">YZ notu: ${safe(item.yz_neden)}</p>` : ""}
+          ${item.link ? `<a class="link" href="${safe(item.link)}" target="_blank" rel="noopener">Kaynağı aç ↗</a>` : ""}
+        </article>
+      `;
+      bindSwipe(document.getElementById("card"));
+    }
+
+    function bindSwipe(card) {
+      if (!card) return;
+      let startX = 0, startY = 0, dx = 0, dy = 0, active = false;
+      card.addEventListener("pointerdown", e => {
+        active = true; startX = e.clientX; startY = e.clientY; card.setPointerCapture(e.pointerId);
+      });
+      card.addEventListener("pointermove", e => {
+        if (!active) return;
+        dx = e.clientX - startX; dy = e.clientY - startY;
+        card.style.transform = `translate(${dx}px, ${dy}px) rotate(${dx * 0.04}deg)`;
+      });
+      const end = () => {
+        if (!active) return;
+        active = false;
+        if (dx > 90) vote("tut");
+        else if (dx < -90) vote("gec");
+        else if (dy < -90) vote("ozet");
+        else card.style.transform = "";
+        dx = dy = 0;
+      };
+      card.addEventListener("pointerup", end);
+      card.addEventListener("pointercancel", end);
+    }
+
+    document.getElementById("btnNo").onclick = () => vote("gec");
+    document.getElementById("btnPin").onclick = () => vote("ozet");
+    document.getElementById("btnOk").onclick = () => vote("tut");
+    window.addEventListener("keydown", e => {
+      if (e.key === "ArrowLeft") vote("gec");
+      if (e.key === "ArrowRight") vote("tut");
+      if (e.key === "ArrowUp") vote("ozet");
+    });
+
+    document.getElementById("fileInput").addEventListener("change", async e => {
+      const f = e.target.files?.[0];
+      if (f) loadData(JSON.parse(await f.text()));
+    });
+
+    document.getElementById("exportBtn").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify({ votes: state.votes }, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "tercihler.json";
+      a.click();
+    });
+
+    fetch("haberler_yz.json").then(r => r.ok ? r.json() : null).then(d => d && loadData(d)).catch(() => {});
+  </script>
+</body>
+</html>
