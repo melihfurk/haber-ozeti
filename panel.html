@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Haber Özeti — Kontrol Paneli</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --card-2: #1e232d;
+      --text: #eef1f6;
+      --muted: #9aa3b2;
+      --line: #2a303c;
+      --accent: #6ea8fe;
+      --ok: #34c759;
+      --warn: #ff9f0a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 20px;
+      line-height: 1.45;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    header {
+      display: flex; flex-wrap: wrap; gap: 12px;
+      align-items: center; justify-content: space-between;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: 1.25rem; margin: 0; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button, input[type="search"], label.file-btn {
+      background: var(--card-2); color: var(--text);
+      border: 1px solid var(--line); border-radius: 8px;
+      padding: 8px 12px; font-size: 0.9rem; cursor: pointer;
+    }
+    button.active { border-color: var(--accent); color: var(--accent); }
+    input[type="search"] { min-width: 200px; cursor: text; }
+    input[type="file"] { display: none; }
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px; margin-bottom: 16px;
+    }
+    .stat {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 10px; padding: 12px 14px;
+    }
+    .stat .k { font-size: 0.78rem; color: var(--muted); }
+    .stat .v { font-size: 1.4rem; font-weight: 700; margin-top: 2px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .list { display: grid; gap: 10px; }
+    .item {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 10px; padding: 12px 14px;
+    }
+    .item-top { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: 0.78rem; color: var(--muted); }
+    .badge {
+      background: var(--card-2); border: 1px solid var(--line);
+      border-radius: 999px; padding: 2px 8px; color: var(--text);
+    }
+    .badge.ok { border-color: rgba(52,199,89,.45); color: var(--ok); }
+    .badge.warn { border-color: rgba(255,159,10,.45); color: var(--warn); }
+    .title { font-weight: 600; margin: 6px 0 4px; }
+    .title a { color: inherit; text-decoration: none; }
+    .title a:hover { text-decoration: underline; }
+    .note { font-size: 0.85rem; color: var(--muted); }
+    .empty { color: var(--muted); padding: 24px; text-align: center; border: 1px dashed var(--line); border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Haber Özeti — Kontrol Paneli</h1>
+      <div class="controls">
+        <label class="file-btn">
+          JSON Seç
+          <input id="fileInput" type="file" accept=".json" />
+        </label>
+        <input id="searchInput" type="search" placeholder="Başlık veya kaynak ara..." />
+        <label style="font-size:0.85rem;color:var(--muted);display:flex;gap:6px;align-items:center;">
+          <input id="topOnly" type="checkbox" checked />
+          Konu başına ilk 5
+        </label>
+      </div>
+    </header>
+
+    <section class="stats" id="stats"></section>
+    <nav class="tabs" id="tabs"></nav>
+    <main class="list" id="list">
+      <div class="empty">
+        Aynı klasörde açılıyorsa otomatik yüklenir; açılmazsa sağ üstten <strong>JSON Seç</strong> ile <code>haberler_yz.json</code> dosyasını seç.
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const state = { data: null, view: "kabul", topic: "Tümü", query: "", topOnly: true };
+
+    function render() {
+      const d = state.data;
+      const statsEl = document.getElementById("stats");
+      const tabsEl = document.getElementById("tabs");
+      const listEl = document.getElementById("list");
+
+      if (!d) return;
+
+      const kabul = d.haberler || [];
+      const gizli = d.gizlendi || [];
+      const hatalar = d.hatali_paket ?? 0;
+
+      statsEl.innerHTML = `
+        <div class="stat"><div class="k">Kabul Edilen</div><div class="v">${kabul.length}</div></div>
+        <div class="stat"><div class="k">Gizlenen</div><div class="v">${gizli.length}</div></div>
+        <div class="stat"><div class="k">Hatalı Paket</div><div class="v">${hatalar}</div></div>
+        <div class="stat"><div class="k">Özetlenen Kayıt</div><div class="v">${kabul.length + gizli.length}</div></div>
+      `;
+
+      const sourceArr = state.view === "kabul" ? kabul : gizli;
+      const topics = ["Tümü", ...new Set(sourceArr.map(x => x.yz_konu || x.kategori || "Diğer"))];
+      if (!topics.includes(state.topic)) state.topic = "Tümü";
+
+      tabsEl.innerHTML = `
+        <button class="${state.view === "kabul" ? "active" : ""}" data-view="kabul">Kabul (${kabul.length})</button>
+        <button class="${state.view === "gizli" ? "active" : ""}" data-view="gizli">Gizlenen (${gizli.length})</button>
+        ${topics.map(t => `<button class="${state.topic === t ? "active" : ""}" data-topic="${esc(t)}">${esc(t)}</button>`).join("")}
+      `;
+
+      const q = state.query.trim().toLowerCase();
+      let filtered = sourceArr.filter(x => {
+        const topic = x.yz_konu || x.kategori || "Diğer";
+        if (state.topic !== "Tümü" && topic !== state.topic) return false;
+        if (!q) return true;
+        return `${x.baslik || ""} ${x.kaynak || ""} ${x.yz_neden || ""} ${x.gizlenme_nedeni || ""}`.toLowerCase().includes(q);
+      });
+
+      if (state.topOnly && state.view === "kabul" && state.topic === "Tümü" && !q) {
+        const buckets = new Map();
+        filtered.forEach(x => {
+          const k = x.yz_konu || x.kategori || "Diğer";
+          const arr = buckets.get(k) || [];
+          if (arr.length < 5) arr.push(x);
+          buckets.set(k, arr);
+        });
+        filtered = [...buckets.values()].flat();
+      }
+
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="empty">Bu filtreye uyan kayıt yok.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(x => {
+        const badgeClass = state.view === "kabul" ? "ok" : "warn";
+        const neden = state.view === "kabul" ? x.yz_neden : (x.gizlenme_nedeni || x.yz_neden);
+        const baslik = x.link
+          ? `<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.baslik || "(Başlıksız)")}</a>`
+          : esc(x.baslik || "(Başlıksız)");
+        return `
+          <article class="item">
+            <div class="item-top">
+              <span class="badge ${badgeClass}">${esc(x.yz_konu || x.kategori || "Belirsiz")}</span>
+              ${x.kaynak ? `<span>${esc(x.kaynak)}</span>` : ""}
+              ${x.yz_model ? `<span>· ${esc(x.yz_model)}</span>` : ""}
+            </div>
+            <div class="title">${baslik}</div>
+            ${neden ? `<div class="note">Neden: ${esc(neden)}</div>` : ""}
+          </article>
+        `;
+      }).join("");
+    }
+
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    document.getElementById("tabs").addEventListener("click", e => {
+      const btn = e.target.closest("button");
+      if (!btn) return;
+      if (btn.dataset.view) state.view = btn.dataset.view;
+      if (btn.dataset.topic) state.topic = btn.dataset.topic;
+      render();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", e => {
+      state.query = e.target.value;
+      render();
+    });
+
+    document.getElementById("topOnly").addEventListener("change", e => {
+      state.topOnly = e.target.checked;
+      render();
+    });
+
+    document.getElementById("fileInput").addEventListener("change", async e => {
+      const f = e.target.files?.[0];
+      if (!f) return;
+      state.data = JSON.parse(await f.text());
+      render();
+    });
+
+    fetch("haberler_yz.json")
+      .then(r => r.ok ? r.json() : null)
+      .then(json => { if (json) { state.data = json; render(); } })
+      .catch(() => {});
+  </script>
+</body>
+</html>
