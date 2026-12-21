@@ -10,8 +10,9 @@ import urllib.request
 ANAHTAR = os.environ.get("GEMINI_API_KEY", "")
 MODEL = "gemini-3.5-flash-lite"
 URL = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % MODEL
-PARTI = 30   # tek istekte kaç haber
-BEKLE = 6    # istekler arası bekleme (saniye)
+PARTI = 30      # tek istekte kaç haber
+BEKLE = 6       # istekler arası bekleme (saniye)
+MAX_ADAY = 90   # ilk denemede üst sınır (tümü için None yap)
 
 TALIMAT = """Sen bir haber editörüsün. Sana numaralı haber başlıkları ve kısa özetleri verilecek.
 Her haber için şunu karar ver: Bu haber "Türkiye'nin iç siyaseti" konusuna giriyor mu?
@@ -32,6 +33,10 @@ SEMA = {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
     "required": ["id", "uygun", "neden"]}}
 
 
+def log(msg):
+    print(msg, flush=True)
+
+
 def sor(parti):
     liste = [{"id": i, "baslik": h["baslik"], "ozet": (h.get("ozet") or "")[:200]}
              for i, h in parti]
@@ -46,17 +51,20 @@ def sor(parti):
             URL, data=govde,
             headers={"Content-Type": "application/json", "x-goog-api-key": ANAHTAR})
         try:
-            with urllib.request.urlopen(istek, timeout=90) as r:
+            with urllib.request.urlopen(istek, timeout=45) as r:
                 veri = json.loads(r.read())
             return json.loads(veri["candidates"][0]["content"]["parts"][0]["text"]), ""
         except urllib.error.HTTPError as e:
             hata = "HTTP %d" % e.code
+            log("  deneme %d -> %s" % (deneme + 1, hata))
             if e.code in (429, 500, 503) and deneme < 2:
-                time.sleep(30 * (deneme + 1))
+                time.sleep(20 * (deneme + 1))
                 continue
             return None, hata
         except Exception as e:
-            return None, type(e).__name__ + ": " + str(e)[:80]
+            hata = type(e).__name__ + ": " + str(e)[:80]
+            log("  deneme %d -> %s" % (deneme + 1, hata))
+            return None, hata
     return None, "denemeler bitti"
 
 
@@ -65,20 +73,28 @@ def main():
         veri = json.load(f)
     haberler = ([dict(h, tut=True) for h in veri["haberler"] if h["kategori"] == "ic_siyaset"] +
                 [dict(h, tut=False) for h in veri["gizlendi"] if h["kategori"] == "ic_siyaset"])
+    toplam_aday = len(haberler)
+    if MAX_ADAY is not None:
+        haberler = haberler[:MAX_ADAY]
     sayili = list(enumerate(haberler))
+    log("Aday sayısı: %d (toplam iç siyaset: %d)" % (len(sayili), toplam_aday))
 
     sonuc, hatalar, istek_sayisi = {}, [], 0
     for b in range(0, len(sayili), PARTI):
         parti = sayili[b:b + PARTI]
+        parti_no = b // PARTI + 1
         if istek_sayisi:
             time.sleep(BEKLE)
+        log("Parti %d (%d haber) gönderiliyor..." % (parti_no, len(parti)))
         cevap, hata = sor(parti)
         istek_sayisi += 1
         if cevap is None:
-            hatalar.append("parti %d: %s" % (b // PARTI + 1, hata))
+            hatalar.append("parti %d: %s" % (parti_no, hata))
+            log("Parti %d HATA: %s" % (parti_no, hata))
             continue
         for c in cevap:
             sonuc[c["id"]] = (c["uygun"], c["neden"])
+        log("Parti %d tamam (%d yanıt)" % (parti_no, len(cevap)))
 
     tut = [(i, h) for i, h in sayili if h["tut"]]
     gizli = [(i, h) for i, h in sayili if not h["tut"]]
@@ -87,7 +103,7 @@ def main():
     onaylanan_tut = sum(1 for i, h in tut if i in sonuc and sonuc[i][0])
 
     s = ["# Gemini denemesi (%s, %d istek)" % (MODEL, istek_sayisi), "",
-         "Toplam iç siyaset adayı: %d" % len(haberler),
+         "İşlenen aday: %d / %d" % (len(haberler), toplam_aday),
          "Cevap gelen: %d" % len(sonuc),
          "Kelime süzgecinin tuttuğu: %d, Gemini'nin de uygun bulduğu: %d" % (len(tut), onaylanan_tut),
          "Kelime süzgecinin gizlediği: %d, Gemini'nin uygun bulduğu: %d" % (len(gizli), len(kurtarilan)),
@@ -99,7 +115,7 @@ def main():
     s += ["", "## Kelime süzgeci GİZLEDİ, Gemini UYGUN BULDU (ilk 30)"]
     s += ["- (%s) %s | %s" % (h["kaynak"], h["baslik"], sonuc[i][1]) for i, h in kurtarilan[:30]]
     rapor = "\n".join(s)
-    print(rapor)
+    log(rapor)
     ozet = os.environ.get("GITHUB_STEP_SUMMARY")
     if ozet:
         with open(ozet, "a", encoding="utf-8") as f:
@@ -108,6 +124,6 @@ def main():
 
 if __name__ == "__main__":
     if not ANAHTAR:
-        print("GEMINI_API_KEY boş.")
+        log("GEMINI_API_KEY boş.")
     else:
         main()
